@@ -20,3 +20,4 @@ print(men_stepped_on_the_moon)
 
 
 ## Result
+Thus, the python program is successfully verified.
