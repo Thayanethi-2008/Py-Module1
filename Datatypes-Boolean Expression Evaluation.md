@@ -26,3 +26,4 @@ d=(False+9)
 <img width="440" height="282" alt="image" src="https://github.com/user-attachments/assets/3c3a6223-859b-4233-b2cc-cb628734fc65" />
 
 ## Result
+Thus, the python program is successfully verified.
